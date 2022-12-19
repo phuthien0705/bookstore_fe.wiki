@@ -1,1 +1,1 @@
-WDS-Training-BE/bookstore_fe
+ecommerce-website create with NextJS
